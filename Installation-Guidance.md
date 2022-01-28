@@ -1,5 +1,4 @@
 Installations
--------------
 
 - Download this plugin, Extract/Unzip the files. 
 
