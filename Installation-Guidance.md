@@ -17,9 +17,9 @@ Installations
 
 - On “Activate Gateway” drop down menu, Choose “MOLPay Online Payment Gateway” and click the [Activate] button.
 
-- Fill in your MOLPay Merchant ID and MOLPay Verify Key. You can have the verify key from MOLPay Merchant Profile
+- Fill in your RazerMS Merchant ID and RazerMS Verify Key. You can have the verify key from RazerMS Merchant Profile
  
-- Now, access your MOLPay merchant account using the loginID and password provided to you.
+- Now, access your RazerMS merchant account using the loginID and password provided to you.
 
 - Click on the "Merchant Profile" tab above.
 
