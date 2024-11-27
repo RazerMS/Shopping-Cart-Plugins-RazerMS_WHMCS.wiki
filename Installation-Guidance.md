@@ -9,7 +9,7 @@ Installations
   
 <WHMCS Root Directory>/modules/gateways/rms.php
   
-<WHMCS Root Directory>/modules/gateways/callback /rms_callback.php
+<WHMCS Root Directory>/modules/gateways/callback /fiuu_callback.php
 ```
 - Login to WHMCS Admin Site.
 
@@ -26,21 +26,21 @@ Installations
 - In the Return URL field enter the following URL:
   
 ```
-<WHMCS Root Directory>/modules/gateways/callback/rms_callback.php
+<WHMCS Root Directory>/modules/gateways/return/fiuu_return.php
 ```
 - Tick Enable Return URL with IPN to enable IPN on return URL [Optional]
 
 - In the Notification URL field enter the following URL:
   
 ```
-<WHMCS Root Directory>/modules/gateways/callback/rms_callback.php
+<WHMCS Root Directory>/modules/gateways/notify/fiuu_notify.php
 ```
 - Tick Enable Notification URL with IPN to enable IPN on notification [Optional]
 
 - In the Callback URL field enter the following URL:
   
 ```
-<WHMCS Root Directory>/modules/gateways/callback/rms_callback.php
+<WHMCS Root Directory>/modules/gateways/callback/fiuu_callback.php
 ```
 
 - Tick Enable Callback URL with IPN to enable IPN on callback [Optional]
