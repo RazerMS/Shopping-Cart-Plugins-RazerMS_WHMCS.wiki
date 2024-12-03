@@ -10,7 +10,7 @@ Installations
   
 <WHMCS Root Directory>/modules/gateways/rms.php
   
-<WHMCS Root Directory>/modules/gateways/callback /fiuu_callback.php
+<WHMCS Root Directory>/modules/gateways/callback/fiuu_callback.php
 ```
 - Login to WHMCS Admin Site.
 
