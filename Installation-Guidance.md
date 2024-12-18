@@ -1,6 +1,8 @@
 Installations
 
-- Download this plugin, Extract/Unzip the files. ( [Shopping-Cart-Plugins-Fiuu_WHMCS](https://github.com/user-attachments/files/17986677/Shopping-Cart-Plugins-Fiuu_WHMCS.zip) )
+- Download this plugin, Extract/Unzip the files. ( 
+[Shopping-Cart-Plugins-Fiuu_WHMCS.zip](https://github.com/user-attachments/files/18176151/Shopping-Cart-Plugins-Fiuu_WHMCS.zip)
+ )
 
 
 - Upload or copy those file and folder into your cart root folder
